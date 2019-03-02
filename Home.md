@@ -15,7 +15,8 @@ Android
 > 6. 가족 연동 기능 - 2차 뎁캠 이후
 > 7. 캘린더 - 2차 뎁캠 이후
 
-2차 DevCamp까지의 Agenda
+
+# 3월 3주차 까지의 Agenda
 
 ## 스플래시 로그인 Activity
 > 1. 기초화면 구현
@@ -23,20 +24,21 @@ Android
 > 3. 네이버 로그인
 
 ## 메인 Activity
-> 1. 기초화면 구현
-> 2. Circle Progress bar
-> 3. recyclerview + LinePagerIndicatorDecoration
+1. 기초화면 구현
+- Circle Progress bar
+- recyclerview + LinePagerIndicatorDecoration
 
 ## 추가 화면 Activity
-> 1. 기초화면 구현 (식물 리스트 + 식물 상세)
-> 2. ViewPager
-> 3. RecyclerView
+1. 기초화면 구현 (식물 리스트 + 식물 상세)
+- ViewPager
+- RecyclerView
 
 ## 상세보기 Activity
-> 1. 기초화면 구현
+1. 기초화면 구현
+- 기초 화면
 
 ## 마이페이지 Activity
-> 1. 미정
+1. 미정
 
 ## To 기획
 
