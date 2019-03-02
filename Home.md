@@ -34,8 +34,8 @@ Android
 - To 기획
 1. 우리 회원가입할때 회원들에게 어떤 정보 받나?
 2. 기획에서 언급된 내용 말고 식물의 다른 정보를 가져올 게 있는가? (ex> 식물종 등)
-> [해당 api 리스트](http://www.nongsaro.go.kr/portal/ps/psz/psza/contentMain.ps?menuId=PS03954) 에서 **실내정원용 식물**을 다룰 예정
-> 샘플은 [여기](http://api.nongsaro.go.kr/sample/rest/garden/gardenList.jsp) 참고
-> 해당 내용 참고하고 우리가 식물에 대해 더 받아야할 정보가 있는지 확인 필요
-
+> [해당 api 리스트](http://www.nongsaro.go.kr/portal/ps/psz/psza/contentMain.ps?menuId=PS03954) 에서 **실내정원용 식물**을 다룰 예정  
+> 샘플은 [여기](http://api.nongsaro.go.kr/sample/rest/garden/gardenList.jsp) 참고  
+> 해당 내용 참고하고 우리가 식물에 대해 더 받아야할 정보가 있는지 확인 필요  
+  
 => 해당 내용이 확정된 이후 서버 작업이 가능함!
