@@ -11,6 +11,9 @@ Android
 > 2. SharedPreference
 > 3. Retrofit2
 > 4. Realm DB 라이브러리 활용 고민 중
+> (5. 카메라)
+> (6. 가족 연동 기능)
+> (7. 캘린더)
 
 - 스플래시 로그인 Activity
 > 1. 기초화면 구현
