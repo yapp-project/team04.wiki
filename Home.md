@@ -1,7 +1,7 @@
 Welcome to the team04 wiki!
 
 Android
-- (PRND android style guide 룰)[https://github.com/PRNDcompany/android-style-guide]을 따름
+- [PRND android style guide 룰](https://github.com/PRNDcompany/android-style-guide)을 따름
 - margin은 기본 16dp를 기준으로 움직임 (single_margin)
 - BaseActivity를 활용해볼까 고민중
 
@@ -29,6 +29,7 @@ Android
 
 - 상세보기 Activity
 > 1. 기초화면 구현
+
 
 - To 기획
 1. 우리 회원가입할때 회원들에게 어떤 정보 받나?
